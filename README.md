@@ -1,5 +1,7 @@
 # Grokbot icon
 
+<img src="assets/icon.png" width="128">
+
 Grokbot icon is the skill a Grok Bot loads when it turns a photo or a persona into a tiny Grokbot-style avatar. The result is a round glossy head with tall capsule eyes that keeps hair, colors, and a signature look.
 
 Style and prompt by [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai). Keep that credit. `skills/grokbot-icon/style.jpg` is the reference image to pass on the first generate.
